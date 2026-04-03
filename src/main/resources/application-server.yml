@@ -1,0 +1,4 @@
+server:
+  servlet:
+    context-path: /api/v1/inventories
+  port: 8087
